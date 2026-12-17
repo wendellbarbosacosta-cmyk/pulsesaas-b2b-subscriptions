@@ -92,12 +92,11 @@ python pipeline_saas_metrics.py
 
 ---
 
-## 👤 Autor
+## Autor
 
 **Wendell Barbosa Costa**  
-*Tech Lead & Especialista em Análise de Dados, SaaS Metrics & Inteligência de Negócio*  
-* Perfil GitHub: [@wendellbarbosacosta-cmyk](https://github.com/wendellbarbosacosta-cmyk)
-
+Data Analyst  
+GitHub: [@wendellbarbosacosta-cmyk](https://github.com/wendellbarbosacosta-cmyk)
 ---
 
 ## 📅 Auditoria e Certificação Técnica
